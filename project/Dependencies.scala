@@ -6,7 +6,7 @@ object Dependencies {
   object versions {
 
     val catsCore   = "2.13.0"
-    val catsEffect = "3.7.1"
+    val catsEffect = "3.7.2"
     val fs2        = "3.16.0"
     val ip4s       = "3.8.0"
     val log4cats   = "2.8.0"
